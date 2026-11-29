@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>TOUBA KHELCOM IMMO</title>
+<html lang="fr"><head>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B3D2E">
+  <meta charset="utf-8"><title>TOUBA KHELCOM IMMO</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--g:#0e4a29;--g2:#1d6b3b;--au:#c9a227;--au2:#f1d77a;--bg:#ffffff;--card:#fff;--tx:#17261c;--mu:#5c6b61;--bd:#d9dfd0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -424,4 +427,10 @@ const P=[...root.children],N=P.length;P.forEach((p,i)=>{p.querySelector(".pn").t
 const tgl=f=>$(".app").classList[f?"add":"toggle"]("shut");
 if(innerWidth<761)tgl(1);
 save();go("dash");
-</script></body></html>
+</script>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+</body></html>
